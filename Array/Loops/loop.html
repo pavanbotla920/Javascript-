@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lopps</title>
+</head>
+<body>
+   <script>
+    /*
+    let num = 1; //Initialization
+    while(num<=10) { //Condition
+      console.log(num);    
+      num = num + 1 ; // Updating
+      //num++ ;
+    }
+    console.log('final value of num is:' + num);
+
+
+    let x = 0;
+    while(x<1){
+        console.log(x);
+        x = Math.random() * 2;
+    }
+    console.log('Final value of x is:  ' + x );
+
+
+   do {
+    // Body of the loop
+   }
+   while(condition);
+  */
+
+   /*let num = 0;   // Initializatiom
+   do {
+    console.log(num);
+    num ++;       // updating
+   } while(false); // condition
+
+  //for(intialisation;condition;update){
+    //Body of the loop
+   for(let num = 1; num <= 8;num++){
+    console.log(num);
+   }
+    */
+
+
+       //Array for Loop
+ /*   let nums = [4,56,8,3,-87,9,78];
+   for (let index=0 ; index <= 6;index++){
+    console.log(nums[index])
+   }
+    */
+
+  //  let nums = [4,56,8,3,-87,9,78];
+  // for (let index=0 ; index <= nums.length-1;index++){
+  //  console.log(nums[index])
+  // }
+
+   /*let nums = [4,56,8,3,-87,9,78];
+   for (let i=0 ; i < nums.length; i++){
+    console.log(nums[i]);
+   }
+    */
+
+     //Accumator Pattern
+
+     /*
+     let nums = [1,3,6,7,9,4];
+     let sum = 0;
+     for(let i = 0;i<nums.length;i++){
+      sum += nums[i];
+     }
+    console.log(`Sum of the array is ${sum}`);
+    */
+    
+
+    /*let nums = [1,3,6,7,9,4];
+    let squares = [];
+    for(let index = 0;index<nums.length;index++){
+      squares[index] = nums[index] * nums[index];
+    }
+    console.log(squares);
+    */
+    
+       //Push 
+     let nums = [1,3,6,7,9,4];
+    let squares = [];
+    for(let index = 0;index<nums.length;index++){
+      squares.push(nums[index] * nums[index]);
+    }
+    console.log(squares);
+
+    for(let i = 0;i<50;i++){
+      console.log(i);
+      if(i==34){
+        break;
+      }
+    }
+
+
+    let arr = [1,3,5,6,7,8,9];
+    for(let i = 0;i<arr.length;i++){
+      if(arr[i] ==8){
+        console.log(`Number found at Index ${i}`);
+        break; //Lets stop a loop early or break out of the loop
+      }
+      console.log('Still looking');
+    }
+      
+     //Odd numbers ko print karega 
+    for(let i = 1;i<=25;i++){
+      if (i % 2 ==0){
+         continue; //Continue is used to skip one iteration or the current iteration
+      }
+       console.log(i);
+    }
+      
+
+     //even numbers print
+    for(let i = 1;i<=25;i++){
+      if (i % 2 ==0){
+        console.log(i);
+      }
+    }
+       //break
+    for(let i = 1;i<=25;i++){
+      if(i == 9){
+        break;   //Break out of the loop
+      }
+      console.log(i);
+    }
+
+    //In thee while loop remenber to do the incremnet manually before using continue
+
+
+
+
+
+   </script>
+  
+</body>
+</html>

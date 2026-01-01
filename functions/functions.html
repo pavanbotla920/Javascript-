@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body> 
+     <h1>JavaScript Functions</h1>
+ <!--
+<p>Call a function to compute the product of p1 and p2 and return the result:</p>
+
+<p id="demo"></p>
+-->
+    
+
+<p>Invoke (Call) a function that converts from fahrenheit to Celcius:</p>
+
+<p id ="demo"></p>
+    <script>
+     /*   let age = 21;
+        function printAge(){
+            console.log(`Your age is ${age}`);
+        }
+
+        printAge();
+        printAge();
+
+        age = 71;
+        printAge();
+
+        age = 1;
+        printAge();
+
+
+       function generateRandomMove() {
+        let random = Math.random();
+        let randomMove = random * 3;
+       } 
+        */
+       
+                
+    /* function sum(a,b) {
+        let sum = a+b;
+        return sum;
+     }
+      
+     console.log(sum(4,5));
+     console.log(sum(2,5));
+
+
+     function greeting(name) {
+        console.log(`Namaste ${name} uncle`);
+     }
+
+     greeting('Titu');
+     greeting('Pavan');
+     */
+
+    // Function to compute the product of p1 and p2
+    function myFunction(p1, p2) {
+    return p1 * p2;
+    }
+
+    let result = myFunction(4, 3);
+    document.getElementById("demo").innerHTML = "The result is: " + result;
+
+
+     function toCelsius(f){
+        return (5/9) * (f-32);
+     }
+
+     let value = toCelsius(88);
+     document.getElementById("demo").innerHTML = value;
+     </script>
+
+
+
+
+    
+</body>
+</html>

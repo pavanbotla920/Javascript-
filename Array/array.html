@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+      
+
+<body>
+
+    <h1>Javascipt Arrays</h1>
+    <p id="demo"></p>
+
+    <script>
+        /*
+     let numbers = [1,4,3,7,5,6,7,8];
+     document.getElementById("demo").innerHTML = numbers;
+
+     const cars = [];
+     cars[0]= "Saab";
+     cars[1]= "Volvo";
+     cars[2]= "BMW";
+     document.getElementById("demo").innerHTML = cars;
+     
+     
+
+     //Accesing the Array elment
+     const cars = new Array("Saab", "Volvo", "BMW");
+     document.getElementById("demo").innerHTML = cars[0];
+
+     */
+
+      //changing the array the  element
+    // const cars = ["Saab", "Volvo", "BMW"];
+     //let size = cars.length;
+     //cars[0] = "Opel";
+     //document.getElementById("demo").innerHTML = size;
+
+     //document.getElementById("demo").innerHTML = cars[cars.length-1];
+
+    /* let arr = [1,2,3];
+     console.log(arr);
+     arr.push(6);
+     console.log(arr);
+
+     console.log('popped' + arr.pop());
+     console.log(arr);
+     */
+     
+      //SPLICE -REMOVE THE ELEMENT
+     /*let arr = [3,5,7,6];
+     console.log(arr);
+     arr.splice(1,2);
+     console.log(arr);
+     */
+
+    //let arr = [3,5,7,6];
+    //console.log(arr.toString())
+
+    let arr = [9,8,5,7,6];
+    console.log(arr);
+
+    //arr.sort();
+    //console.log(arr);
+
+    console.log(arr.valueOf());
+    let arr2 = arr;
+    arr2[0] = 99;
+    console.log(arr);
+
+    let [a,b,c,d]  = arr;
+    console.log(a + " " + b + " " + c + '' + d);
+
+
+    </script>
+</body>
+</html>
